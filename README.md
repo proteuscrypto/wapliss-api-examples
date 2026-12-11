@@ -8,6 +8,12 @@ Wapliss links your own WhatsApp number (like WhatsApp Web) and exposes it throug
 - OpenAPI 3.1: [`https://wapliss.com/openapi.json`](https://wapliss.com/openapi.json)
 - Auth: `Authorization: Bearer wp_live_…` (or `X-API-Key: wp_live_…`)
 
+## Wapliss API: quick summary | Resumen
+
+**English:** Use the Wapliss WhatsApp REST API and signed webhooks to send messages, read chats and receive events from your application or automation. This repository includes runnable examples for curl, Node.js, Python and n8n. [Create a free Wapliss account](https://wapliss.com/?utm_source=github&utm_medium=readme&utm_campaign=wapliss-api-examples) and see the [API documentation](https://wapliss.com/docs).
+
+**Español:** Integra WhatsApp en tu aplicación con la API REST y los webhooks firmados de Wapliss. Aquí encontrarás ejemplos para curl, Node.js, Python y n8n para enviar mensajes, consultar chats y recibir eventos. [Crea una cuenta gratuita](https://wapliss.com/?utm_source=github&utm_medium=readme&utm_campaign=wapliss-api-examples) y consulta la [documentación de la API](https://wapliss.com/docs).
+
 ## Contents
 
 - [1. Get an API key](#1-get-an-api-key)
